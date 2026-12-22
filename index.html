@@ -212,7 +212,7 @@ details p{padding-bottom:1.375rem}
 footer{border-top:1px solid var(--rule);margin-top:clamp(3rem,6vw,4.5rem);padding-block:2rem 3.5rem;font-size:1rem}
 footer p+p{margin-top:.5rem;color:var(--ink-2)}
 @media (max-width:40rem){
-  .top{padding-top:.75rem}.top ul{gap:0 1.25rem}.top a{font-size:1rem}
+  .top{padding-top:.75rem}.top ul{gap:0 .875rem}.top a{font-size:1rem}
   .intro{padding-top:1rem;gap:1.25rem}
   h1{font-size:clamp(2rem,9.6vw,2.6rem)}
   .hero .btn{width:100%}.hero .buy,.hero .acts{width:100%}
@@ -233,6 +233,7 @@ footer p+p{margin-top:.5rem;color:var(--ink-2)}
       <li><a href="#switch">How it works</a></li>
       <li><a href="#check">Check my site</a></li>
       <li><a href="#price">Price</a></li>
+      <li><a href="guide/">Guide</a></li>
     </ul></nav>
   </div>
 </header>
@@ -318,6 +319,7 @@ footer p+p{margin-top:.5rem;color:var(--ink-2)}
       <h2 id="check-h">Check if it fits your site</h2>
       <p class="needs-js">Type the address of the WordPress site that your plugin calls for updates.</p>
       <p>The check looks for <code>lsq/v1</code>, the address that the official Lemon Squeezy plugin adds to your site and that Update Lifeline can take over.</p>
+      <p>Not sure which address your plugin calls? The <a href="guide/#case">migration guide</a> shows how to find it in your code.</p>
     </div>
     <div>
       <form id="form" action="#check" novalidate>

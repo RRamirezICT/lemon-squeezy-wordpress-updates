@@ -12,7 +12,7 @@ Last checked: December 21, 2026.
 - After that date, license keys, files and links hosted on its platform [will become inaccessible](https://docs.lemonsqueezy.com/migration/digital-fulfillment).
 - It [recommends](https://docs.lemonsqueezy.com/migration) starting your migration by mid-January 2027.
 
-The same migration page, in the prompt it offers for coding agents, includes the License API in what will become inaccessible after that date. We found no mention of WordPress updates on those pages. Plan as if they stop on that date too.
+[The digital fulfillment page](https://docs.lemonsqueezy.com/migration/digital-fulfillment), in the prompt it offers for coding agents, includes the License API in what will become inaccessible after that date. We found no mention of WordPress updates on those pages. Plan as if they stop on that date too.
 
 ## Which case are you?
 

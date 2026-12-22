@@ -15,7 +15,7 @@ You may find both.
 
 ## What is here, free
 
-- **[Migration guide](GUIDE.md):** what breaks, what does not, the options with their prices, and the exact answer your installed copies expect if you want to write your own solution.
+- **[Migration guide](https://rramirezict.github.io/lemon-squeezy-wordpress-updates/guide/):** what breaks, what does not, the options with their prices, and the exact answer your installed copies expect if you want to write your own solution. Also [in this repository](GUIDE.md).
 - **[Checker](https://rramirezict.github.io/lemon-squeezy-wordpress-updates/):** type your site and see if it offers `lsq/v1`. Your browser asks the site directly, and we do not receive the address.
 
 ## The paid option
